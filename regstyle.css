@@ -1,0 +1,256 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.form-wizard {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 600px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    display: flex; /* Flex container for vertical alignment */
+    flex-direction: column; /* Stack children vertically */
+    min-height: 500px; /* Adjust as needed */
+}
+
+
+
+.steps-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.steps-header div {
+    flex: 1;
+    text-align: center;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.steps-header div.active {
+    color: #4caf50;
+}
+
+.steps-header div.active::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 0;
+    width: 50%;
+    height: 3px;
+    background: #4caf50;
+}
+
+.form-step {
+    margin-top: 20px;
+    display: none;
+    flex: 1; /* Fill available vertical space */
+    overflow: auto; /* Enable scrolling if content exceeds height */
+}
+
+.form-step.active {
+    display: flex; /* Show active step */
+    flex-direction: column; /* Stack elements vertically */
+}
+
+.step-buttons {
+    margin-top: auto; /* Push buttons to the bottom */
+    display: flex;
+    justify-content: space-between;
+}
+
+.step-buttons button {
+    padding: 10px 20px;
+    margin: 5px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+.upload-container,
+select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+.upload-container {
+    border: 2px dashed #ccc;
+    border-radius: 5px;
+    text-align: center;
+    padding: 20px;
+    cursor: pointer;
+    transition: border 0.3s;
+}
+
+.upload-container:hover {
+    border-color: #4caf50;
+}
+
+.upload-label {
+    cursor: pointer;
+}
+
+#file-preview {
+    margin-top: 10px;
+}
+
+#file-preview img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+.reminder {
+    font-size: 0.9em;
+    color: #777;
+}
+
+.school-card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.school-card {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.school-card:hover,
+.school-card.selected {
+    background-color: #4caf50;
+    color: white;
+}
+
+.expiration-date-ccv {
+    display: flex;
+    gap: 10px;
+    align-items: center; /* Align items to the center */
+}
+
+.expiration-date {
+    display: flex;
+    gap: 10px;
+    flex: 2;
+}
+
+.ccv-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.ccv-container label {
+    margin-bottom: 5px;
+}
+
+.required {
+    color: red;
+}
+
+/* Invoice Styles */
+.invoice {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.invoice-header {
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.invoice-header h3 {
+    margin: 0;
+    font-size: 24px;
+    color: #4caf50;
+}
+
+.invoice-body p {
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+.invoice-body p strong {
+    color: #333;
+}
+
+@media (max-width: 600px) {
+    .invoice {
+        padding: 15px;
+    }
+
+    .invoice-header h3 {
+        font-size: 20px;
+    }
+
+    .invoice-body p {
+        font-size: 14px;
+    }
+}
+
+
+.steps-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px; /* Adjust this value as needed for the desired space */
+}
+
+.form-step {
+    margin-top: 20px; /* Adds some space between header and form content */
+    display: none;
+}
+
+.file-preview-image {
+    max-width: 100%;
+    height: auto;
+}
+.upload-container {
+    border: 2px dashed #ccc;
+    padding: 20px;
+    text-align: center;
+    cursor: pointer;
+}
+.upload-container:hover {
+    border-color: #aaa;
+}
+.upload-label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+
+
+.view-btn {
+    background-color: #fff600; /* Yellow background */
+    border-color: transparent; /* Remove border */
+    color: #ffffff; /* White text */
+}

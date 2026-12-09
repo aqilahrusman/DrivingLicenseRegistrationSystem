@@ -1,0 +1,61 @@
+body {
+        background: #f7f7ff;
+        margin-top: 20px;
+        font-family: 'Poppins', sans-serif;
+    }
+    .card {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+        word-wrap: break-word;
+        background-color: #fff;
+        background-clip: border-box;
+        border: 0 solid transparent;
+        border-radius: .25rem;
+        margin-bottom: 1.5rem;
+        box-shadow: 0 2px 6px 0 rgb(218 218 253 / 65%), 0 2px 6px 0 rgb(206 206 238 / 54%);
+    }
+    .me-2 {
+        margin-right: .5rem!important;
+    }
+    .main-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .main-cards {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+    .main-cards .card {
+        width: calc(50% - 2rem); /* Adjust width and margin as needed */
+        margin: 1rem;
+        padding: 1rem;
+        text-align: center;
+    }
+    .card-inner {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+    }
+    .material-icons-outlined {
+        font-size: 2rem;
+    }
+    .dashboard-header {
+        background: #4e73df;
+        color: white;
+        padding: 20px;
+        text-align: center;
+        font-size: 1.5rem;
+        font-weight: bold;
+        margin-bottom: 50px; /* Adjust this value */
+    }
+    .card-number {
+        font-size: 2rem;
+        font-weight: bold;
+        margin-top: 0.5rem;
+    }

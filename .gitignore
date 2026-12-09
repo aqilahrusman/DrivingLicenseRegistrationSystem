@@ -1,0 +1,19 @@
+# Personal and uploaded files
+/uploads/
+/images/
+
+# Sensitive documents
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.log
